@@ -1,0 +1,4 @@
+# Ignore current local environment files
+.venv/
+.env
+
