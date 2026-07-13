@@ -30,3 +30,7 @@ scikit-learn
 torch 
 torchvision
 torchaudio
+
+
+#embedding
+sentence-transformers
