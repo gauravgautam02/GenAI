@@ -2,6 +2,10 @@
 langchain
 langchain-core
 
+#LangChain 
+langchain-core
+uuid-utils
+
 # OpenAI Integration
 langchain-openai
 openai
